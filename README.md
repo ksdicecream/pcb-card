@@ -22,4 +22,5 @@ Card in JLCPCB Previewer
 
 ## Cost:
 Ordering through [JLCPCB](jlcpcb.com)
+
 <img width="600" alt="cost" src="https://github.com/user-attachments/assets/d379f3d7-2d30-413f-93fa-15d8978c5b9b" />
