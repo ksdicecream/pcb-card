@@ -18,8 +18,6 @@ Card in PCB Editor
 <img width="200" alt="jlcpcb previewer screenshot" src="https://github.com/user-attachments/assets/e2e43da5-0c35-44b2-9feb-dbd6d1fe96e4" />
 
 Card in JLCPCB Previewer
-Designator	Footprint	Quantity	Value	LCSC Part #
-C1	603	1	220n	
 
 
 ## Bill of Materials (BOM):
