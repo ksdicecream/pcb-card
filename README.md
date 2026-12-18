@@ -18,9 +18,20 @@ Card in PCB Editor
 <img width="200" alt="jlcpcb previewer screenshot" src="https://github.com/user-attachments/assets/e2e43da5-0c35-44b2-9feb-dbd6d1fe96e4" />
 
 Card in JLCPCB Previewer
+Designator	Footprint	Quantity	Value	LCSC Part #
+C1	603	1	220n	
 
 
-## Cost:
+## Bill of Materials (BOM):
+
+| Designator | Footprint | Quantity | Value | LCSC Part # |
+| --- | --- | --- | --- | --- |
+| C1 | 603 | 1 | 220n | |
+| D1 | 805 | 1 | LED | |
+| U1 | 603 | 1 | 47 | |
+| R1 | NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm | 1 | NT3H2111W0FHKH | C710403 |
+
+
 Ordering through [JLCPCB](jlcpcb.com)
 
 <img width="600" alt="cost" src="https://github.com/user-attachments/assets/d379f3d7-2d30-413f-93fa-15d8978c5b9b" />
